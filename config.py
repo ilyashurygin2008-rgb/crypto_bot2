@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+BOT_TOKEN = os.getenv("7461645384:AAHwdcv-VaJD6GhRwxiXY8XC2UX_v-oJ380", "7461645384:AAHwdcv-VaJD6GhRwxiXY8XC2UX_v-oJ380")
 
 # Валюты для отображения
 FIAT_CURRENCIES = ["rub", "eur", "jpy"]  # Рубли, Евро, Иены
